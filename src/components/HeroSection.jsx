@@ -13,7 +13,7 @@ function Hero({ onEnter }) {
       <div className="hero-content">
         <p className="hero-tag">PERSONAL PORTFOLIO</p>
 
-        <h1>Arbaaz.</h1>
+        <h1>Arbaaz</h1>
 
         <h2>Computer Science Student</h2>
 
