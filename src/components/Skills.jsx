@@ -33,7 +33,7 @@ function Skills() {
       <div className="skills-inner">
         <div className="skills-heading">
           <p className="section-label">02 / TECHNICAL PROFILE</p>
-          <h1>Skills & Areas of Interest.</h1>
+          <h1>Skills & Areas of Interest</h1>
           <p className="skills-subtitle">
             Technologies I'm learning and areas I'm exploring.
           </p>

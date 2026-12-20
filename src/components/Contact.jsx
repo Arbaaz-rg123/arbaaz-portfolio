@@ -7,7 +7,7 @@ function Contact() {
       <div className="contact-content">
         <p className="section-label">04 / CONTACT</p>
 
-        <h1>Let's connect.</h1>
+        <h1>Let's connect</h1>
 
         <hr className="contact-divider" />
 

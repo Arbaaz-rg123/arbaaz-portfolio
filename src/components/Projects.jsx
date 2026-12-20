@@ -42,7 +42,7 @@ function Projects() {
       <div className="projects-inner">
         <div className="projects-heading">
           <p className="section-label">03 / SELECTED WORK</p>
-          <h1>Projects & Explorations.</h1>
+          <h1>Projects & Explorations</h1>
           <p className="projects-subtitle">
             A collection of projects and technical explorations.
           </p>
@@ -79,3 +79,4 @@ function Projects() {
 }
 
 export default Projects
+  

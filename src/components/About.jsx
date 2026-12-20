@@ -9,7 +9,7 @@ function About() {
         <div className="about-copy">
           <p className="section-label">ABOUT ME</p>
 
-          <h1>Curiosity drives<br />investigation.</h1>
+          <h1>Curiosity drives<br />investigation</h1>
 
           <hr className="about-divider" />
 
