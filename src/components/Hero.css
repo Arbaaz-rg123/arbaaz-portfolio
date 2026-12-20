@@ -1,0 +1,142 @@
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  color: #F4F0E6;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.05) 0%,
+    rgba(0, 0, 0, 0.15) 35%,
+    rgba(0, 0, 0, 0.75) 65%,
+    rgba(0, 0, 0, 0.9) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  margin-left: auto;
+  max-width: 480px;
+  width: 40%;
+  text-align: left;
+  transform: translateX(75px);
+}
+
+.hero-tag {
+  color: #A8C5A0;
+  letter-spacing: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  color: #F4F0E6;
+  font-family: Georgia, serif;
+  font-size: clamp(60px, 8vw, 96px);
+  font-weight: 400;
+  letter-spacing: -2px;
+  margin: 10px 0;
+}
+
+.hero h2 {
+  color: #D5DCCF;
+  font-size: 23px;
+  font-weight: 400;
+  margin: 15px 0;
+}
+
+.hero-speciality {
+  color: #A8C5A0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+.hero-description {
+  color: #D0D0CA;
+  max-width: 480px;
+  line-height: 1.9;
+  font-size: 16px;
+  margin: 20px 0 35px;
+}
+
+.hero-button {
+  display: inline-block;
+  background-color: #A8C5A0;
+  color: #101810;
+  padding: 16px 34px;
+  text-decoration: none;
+  border: 1px solid #A8C5A0;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: transparent;
+  color: #F4F0E6;
+  transform: translateY(-3px);
+}
+
+.hero-footer {
+  position: absolute;
+  bottom: 30px;
+  left: 10%;
+  right: 10%;
+  display: flex;
+  justify-content: space-between;
+  color: #A8C5A0;
+  font-size: 10px;
+  letter-spacing: 2px;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100vh;
+    padding: 60px 8%;
+    background-position: 35% center;
+  }
+
+  .hero-overlay {
+    background: rgba(0, 0, 0, 0.72);
+  }
+
+  .hero-content {
+    margin: auto 0;
+    width: 100%;
+    max-width: 100%;
+    transform: none;
+  }
+
+  .hero h1 {
+    font-size: 64px;
+  }
+
+  .hero h2 {
+    font-size: 20px;
+  }
+
+  .hero-footer {
+    left: 8%;
+    right: 8%;
+    font-size: 9px;
+  }
+}

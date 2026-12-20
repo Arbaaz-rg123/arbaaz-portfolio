@@ -1,0 +1,124 @@
+
+.contact {
+  width: 90%;
+  max-width: 1480px;
+  min-height: 580px;
+  margin: 90px auto 45px;
+  padding: 100px 65px 90px;
+  background: rgba(248, 246, 240, 0.94);
+  border: 1px solid rgba(184, 148, 80, 0.4);
+  color: #171717;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.contact-content {
+  max-width: 750px;
+}
+
+.contact .section-label {
+  color: #92713B;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.contact h1 {
+  font-family: 'Marcellus', serif;
+  font-size: clamp(55px, 7vw, 88px);
+  font-weight: 400;
+  line-height: 1.15;
+  color: #A18443;
+  margin: 10px 0 25px;
+}
+
+.contact-divider {
+  width: 100%;
+  max-width: 650px;
+  height: 1px;
+  border: 0;
+  background: linear-gradient(
+    90deg,
+    #A18443,
+    #D8C69B,
+    transparent
+  );
+  margin-bottom: 30px;
+}
+
+.contact-description {
+  max-width: 560px;
+  color: #45433F;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 28px;
+  background: transparent;
+  color: #806638;
+  text-decoration: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  border: 1px solid #A18443;
+  transition: 0.3s ease;
+}
+
+.contact-button span {
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+
+.contact-button:hover {
+  background: #A18443;
+  color: #FFFFFF;
+}
+
+.contact-button:hover span {
+  transform: translate(3px, -3px);
+}
+
+.contact-footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-top: 1px solid rgba(184, 148, 80, 0.4);
+  padding-top: 25px;
+  margin-top: 90px;
+  color: #92713B;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    width: 94%;
+    min-height: 520px;
+    padding: 65px 30px 35px;
+  }
+
+  .contact h1 {
+    font-size: 52px;
+  }
+
+  .contact-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 65px;
+  }
+}
